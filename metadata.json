@@ -1,0 +1,8 @@
+{
+  "name": "AuraWise — Interactive Self-Learning Center",
+  "description": "Turn any subject into a personal, visual, and interactive classroom with visual diagrams, hands-on challenges, curated media shelves, and a reusable study toolkit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
